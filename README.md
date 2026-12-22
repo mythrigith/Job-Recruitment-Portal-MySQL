@@ -32,5 +32,17 @@ For additional tests, open `demo_tests.sql` and execute individual blocks. Some 
 ## Documentation
 `Job_Recruitment_Portal_Implementation.docx` contains the implementation and reported test results. Results are reconstructed, not captured terminal logs.
 
-## Team contributions
-Add each team member's actual name and contribution here before final submission.
+## Team Members and Contributions
+
+**Mythri Sangars — Individual Project**
+
+- Project planning and requirement analysis.
+- Database design and ER diagram.
+- Creation of seven relational database tables.
+- Insertion and management of 65 sample records.
+- Implementation of 18 SQL retrieval queries.
+- Development of six stored procedures and six triggers.
+- Testing and validation using MySQL Command Line Client.
+- Project documentation and GitHub repository management.
+
+The entire project was independently implemented and tested by Mythri Sangars.
